@@ -1,0 +1,26 @@
+[
+  {
+    "id": "sub_js",
+    "name": "JavaScript",
+    "description": "Core JavaScript from fundamentals to advanced patterns",
+    "createdAt": "2026-05-10"
+  },
+  {
+    "id": "sub_java",
+    "name": "Java",
+    "description": "Java language fundamentals and OOP concepts",
+    "createdAt": "2026-05-10"
+  },
+  {
+    "id": "sub_dbms",
+    "name": "DBMS",
+    "description": "Database Management Systems — theory, design, and SQL",
+    "createdAt": "2026-05-10"
+  },
+  {
+    "id": "sub_stats",
+    "name": "Statistics",
+    "description": "Statistics fundamentals through inferential methods",
+    "createdAt": "2026-05-10"
+  }
+]

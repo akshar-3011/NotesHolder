@@ -1,0 +1,54 @@
+[
+  {
+    "id": "note_20260510_001",
+    "title": "What is JavaScript?",
+    "subjectId": "sub_js",
+    "topic": "Introduction",
+    "type": "concept",
+    "tags": ["multi-paradigm", "browser", "interpreted-language"],
+    "content": "# What is JavaScript?\n\n## Simple Explanation\n\nJavaScript is the language that makes web pages interactive.\n\n## Core Concept\n\nIt is a dynamically typed, multi-paradigm scripting language that runs in the browser and on servers via Node.js.\n\n## Exam Focus\n\n- JS is case-sensitive\n- JS is NOT Java\n- Files use the `.js` extension\n\n## Common Mistakes\n\n- Writing `Console.log` instead of `console.log`\n- Thinking JavaScript and Java are related",
+    "relatedNoteIds": ["note_20260510_002", "note_20260510_003"],
+    "source": "self",
+    "createdAt": "2026-05-10",
+    "updatedAt": "2026-05-10"
+  },
+  {
+    "id": "note_20260510_002",
+    "title": "Inception of Java",
+    "subjectId": "sub_java",
+    "topic": "Java Fundamentals",
+    "type": "concept",
+    "tags": ["java-history", "jvm", "wora"],
+    "content": "# Inception of Java\n\n## Simple Explanation\n\nJava began as a language designed for portability, letting code run on many devices without rewriting it. Today it powers backend services, Android apps, and enterprise systems.\n\n## Core Concept\n\nJava compiles source code into bytecode, which runs on the Java Virtual Machine. This intermediate layer provides platform independence and managed memory through garbage collection. Java emphasizes strong typing, object-oriented design, and a rich standard library.\n\n## Exam Focus\n\n- Java code compiles to bytecode\n- The JVM runs bytecode on any OS\n- Java is strongly typed and class-based\n\n## Common Mistakes\n\n- Confusing the JDK with the JRE\n- Expecting Java to behave like JavaScript",
+    "relatedNoteIds": ["note_20260510_001", "note_20260510_004"],
+    "source": "self",
+    "createdAt": "2026-05-10",
+    "updatedAt": "2026-05-10"
+  },
+  {
+    "id": "note_20260510_003",
+    "title": "What is a Database?",
+    "subjectId": "sub_dbms",
+    "topic": "Database Fundamentals",
+    "type": "concept",
+    "tags": ["data-storage", "tables", "sql"],
+    "content": "# What is a Database?\n\n## Simple Explanation\n\nA database is an organized collection of data that makes it easy to store, find, and update information. It powers everything from small apps to large enterprise systems.\n\n## Core Concept\n\nDatabases structure data into tables, rows, and columns (in relational systems) and enforce rules for consistency. A DBMS provides tools for querying, indexing, and controlling access. SQL is the standard language used to interact with relational databases.\n\n## Exam Focus\n\n- Databases store data reliably\n- DBMS manages security and concurrency\n- SQL is used to query relational data\n\n## Common Mistakes\n\n- Treating a table like a spreadsheet without constraints\n- Forgetting to index frequently queried columns",
+    "relatedNoteIds": ["note_20260510_004"],
+    "source": "self",
+    "createdAt": "2026-05-10",
+    "updatedAt": "2026-05-10"
+  },
+  {
+    "id": "note_20260510_004",
+    "title": "What is Statistics?",
+    "subjectId": "sub_stats",
+    "topic": "Statistics Fundamentals",
+    "type": "concept",
+    "tags": ["data", "probability", "analysis"],
+    "content": "# What is Statistics?\n\n## Simple Explanation\n\nStatistics is the practice of collecting data and turning it into useful information. It helps us describe what happened and make educated guesses about what might happen next.\n\n## Core Concept\n\nStatistics covers descriptive techniques (summaries, charts, averages) and inferential techniques (sampling, estimation, hypothesis testing). Sound statistical reasoning relies on understanding variability, distributions, and probability.\n\n## Exam Focus\n\n- Descriptive stats summarize data\n- Inferential stats generalize from samples\n- Probability models uncertainty\n\n## Common Mistakes\n\n- Confusing correlation with causation\n- Ignoring sample bias or small sample sizes",
+    "relatedNoteIds": ["note_20260510_003", "note_20260510_002"],
+    "source": "self",
+    "createdAt": "2026-05-10",
+    "updatedAt": "2026-05-10"
+  }
+]
