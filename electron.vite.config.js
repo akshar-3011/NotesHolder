@@ -1,13 +1,14 @@
+import { resolve } from "path";
 import { defineConfig } from "electron-vite";
 import react from "@vitejs/plugin-react";
 
 export default defineConfig({
   main: {
     build: {
-      lib: {
-        entry: "electron/index.js",
-      },
       rollupOptions: {
+        input: {
+          index: resolve(__dirname, "electron/index.js"),
+        },
         external: ["better-sqlite3", "express", "cors"],
       },
     },
